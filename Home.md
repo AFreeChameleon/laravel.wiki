@@ -13,6 +13,7 @@ Go into file explorer and find C:/xampp/apache/conf/extra
 And you need to find the httpd-vhosts.conf and add another virtual host. All we need is the server name and document root.
 
 DocumentRoot is where the public folder in the new laravel app is e.g 
+
 `
 DocumentRoot "C:/xampp/htdocs/lsapp/public"
 ServerName lsapp.test
