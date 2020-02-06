@@ -2,7 +2,9 @@
 
 `
 cd C:/xampp/htdocs
+
 composer global require laravel/installer
+
 laravel new <name>
 `
 
@@ -21,8 +23,11 @@ ServerName lsapp.test
 `
 
 ### Note
+
 Cannot have an extension of .dev for browsers
+
 ***
+
 We also need another virtual host at the top with
 
 `
@@ -35,6 +40,7 @@ We also need another virtual host at the top with
 </VirtualHost>
 `
 ***
+
 We need to edit one more file in:
 
 `
