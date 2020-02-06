@@ -1,12 +1,11 @@
 # Set up laravel environment on Windows
 
-`
-cd C:/xampp/htdocs
+`cd C:/xampp/htdocs`
 
-composer global require laravel/installer
+`composer global require laravel/installer`
 
-laravel new <name>
-`
+`laravel new <name>`
+
 
 ***
 
@@ -16,11 +15,11 @@ And you need to find the httpd-vhosts.conf and add another virtual host. All we 
 
 DocumentRoot is where the public folder in the new laravel app is e.g 
 
-`
-DocumentRoot "C:/xampp/htdocs/lsapp/public"
 
-ServerName lsapp.test
-`
+`DocumentRoot "C:/xampp/htdocs/lsapp/public"`
+
+`ServerName lsapp.test`
+
 
 ### Note
 
@@ -30,32 +29,27 @@ Cannot have an extension of .dev for browsers
 
 We also need another virtual host at the top with
 
-`
-<VirtualHost *:80>
+`<VirtualHost *:80>`
 
-  DocumentRoot "C:/xampp/htdocs"
+`  DocumentRoot "C:/xampp/htdocs"`
 
-  ServerName localhost
+`  ServerName localhost`
 
-</VirtualHost>
-`
+`</VirtualHost>`
+
 ***
 
 We need to edit one more file in:
 
-`
-C:/Windows/System32/drivers/etc
-`
+`C:/Windows/System32/drivers/etc`
 
 and open hosts.
 
 At the bottom, add: 
 
-`
-127.0.0.1  localhost
+`127.0.0.1  localhost`
 
-127.0.0.1  lsapp.test
-`
+`127.0.0.1  lsapp.test`
 
 ***
 
